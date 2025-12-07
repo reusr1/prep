@@ -1,0 +1,11 @@
+{INCLUDE::components.prep}
+*MAIN
+{HEADER::Welcome to Prep}
+
+Here are some features:
+{BULLET::Block definitions}
+{BULLET::Positional arguments}
+{BULLET::Nested block calls}
+{BULLET::File includes}
+
+{FOOTER}

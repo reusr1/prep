@@ -1,0 +1,6 @@
+*BOLD
+[{ARG1}]
+*ITALIC
+_{ARG1}_
+*CODE
+`{ARG1}`

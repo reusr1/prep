@@ -1,0 +1,25 @@
+*HEADER
+┌─────────────────────────────────────┐
+│  {ARG1}
+└─────────────────────────────────────┘
+*TASK_DONE
+  [✓] {ARG1}
+*TASK_TODO
+  [ ] {ARG1}
+*SEPARATOR
+  ─────────────────────────────────
+*PRIORITY
+{IFEQ::{ARG1}::high::🔴 HIGH}{IFEQ::{ARG1}::medium::🟡 MEDIUM}{IFEQ::{ARG1}::low::🟢 LOW}
+*MAIN
+{HEADER::Today's Tasks}
+
+Priority: {PRIORITY::high}
+
+Completed:
+{EACH::TASK_DONE::Buy groceries::Fix bug #123::Update dependencies}
+
+To Do:
+{EACH::TASK_TODO::Call dentist::Review PR::Write docs}
+
+{SEPARATOR}
+{IF::show_legend::Legend: [✓] = done, [ ] = pending}

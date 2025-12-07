@@ -1,0 +1,6 @@
+{INCLUDE::circular-a.prep}
+*B
+Block B
+*MAIN
+{A}
+{B}
